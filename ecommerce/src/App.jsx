@@ -1,5 +1,5 @@
 import { HomePage } from './Pages/HomePage'
-import { CheckoutPage } from './Pages/CheckoutPage'
+import { CheckoutPage } from './Pages/checkout/CheckoutPage'
 import { OrdersPage } from './Pages/OrdersPage'
 import { Route, Routes } from 'react-router'
 import './App.css'

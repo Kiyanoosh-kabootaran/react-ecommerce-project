@@ -1,5 +1,5 @@
 import './checkout.css'
-import { CheckoutHeader } from '../components/CheckoutHeader'
+import { CheckoutHeader } from './CheckoutHeader'
 
 export function CheckoutPage() {
 
