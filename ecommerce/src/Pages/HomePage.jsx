@@ -5,6 +5,7 @@ export function HomePage() {
   return (
     <>
       <title>Ecommerce Project</title>
+      <link rel="icon" type="image/svg+xml" href="/public/images/favicaons/home-favicon.png" />
 
       <Header />
 
