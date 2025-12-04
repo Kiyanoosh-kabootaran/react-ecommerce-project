@@ -4,16 +4,17 @@ import { Header } from '../../components/Header'
 import './HomePage.css'
 import { Productsgrid } from './ProductsGrid'
 
-export function HomePage({cart}) {
+export function HomePage({ cart }) {
 
   const [products, setProducts] = useState([]);
-  
+
 
   useEffect(() => {
-    axios.get('/api/products')
-      .then((response) => {
-        setProducts(response.data)
-      });
+    const getHomeData = async () => {
+      const response = await axios.get('/api/products')
+      setProducts(response.data)
+    }
+    getHomeData();
   }, [])
 
   return (
