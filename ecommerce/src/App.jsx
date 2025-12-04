@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react'
 import axios from 'axios'
-import { HomePage } from './Pages/HomePage'
+import { HomePage } from './Pages/home/HomePage'
 import { CheckoutPage } from './Pages/checkout/CheckoutPage'
-import { OrdersPage } from './Pages/OrdersPage'
-import { TrackingPage } from './Pages/TrackingPage'
-import { NotFoundPage } from './Pages/NotFoundPage'
+import { OrdersPage } from "./Pages/orders/OrdersPage"
+import { TrackingPage } from './Pages/TrackingPage/TrackingPage'
+import { NotFoundPage } from './Pages/NotFoundPage/NotFoundPage'
 import { Route, Routes } from 'react-router'
 import './App.css'
 function App() {
