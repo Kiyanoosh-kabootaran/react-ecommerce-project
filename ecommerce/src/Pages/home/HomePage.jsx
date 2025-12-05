@@ -2,7 +2,7 @@ import axios from 'axios'
 import { useEffect, useState } from 'react'
 import { Header } from '../../components/Header'
 import './HomePage.css'
-import { Productsgrid } from './ProductsGrid'
+import { ProductsGrid } from './ProductsGrid'
 
 export function HomePage({ cart }) {
 
@@ -25,7 +25,7 @@ export function HomePage({ cart }) {
       <Header cart={cart} />
 
       <div className="home-page">
-        <Productsgrid products={products} />
+        <ProductsGrid products={products} />
       </div>
     </>
   )
