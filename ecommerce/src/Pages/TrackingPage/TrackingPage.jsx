@@ -1,7 +1,12 @@
 import { Header } from "../../components/Header"
 import './TrackingPage.css'
+import { useParams } from "react-router"
 
 export function TrackingPage({cart}) {
+  const {orderId , productId} = useParams()
+  console.log(orderId);
+  console.log(productId);
+
   return (
     <>
       <title>tracking</title>

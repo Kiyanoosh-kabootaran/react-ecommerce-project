@@ -3,6 +3,7 @@ import { Link } from "react-router"
 import { Fragment } from "react"
 
 export function OrderDetailsGrid({ order }) {
+
   return (
     <div className="order-details-grid">
       {order.products.map((orderProduct) => {
@@ -30,7 +31,7 @@ export function OrderDetailsGrid({ order }) {
             </div>
 
             <div className="product-actions">
-              <Link to="/tracking">
+              <Link to = {`/tracking/${order.id}/${orderProduct.product.id}`}>
                 <button className="track-package-button button-secondary">
                   Track package
                 </button>
