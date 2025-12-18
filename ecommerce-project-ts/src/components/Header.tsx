@@ -2,14 +2,22 @@ import { NavLink,useNavigate,useSearchParams } from "react-router"
 import { useState } from "react";
 import './Header.css'
 
-export function Header({ cart }) {
+type HeaderProps = {
+  cart: {
+    productId: string;
+    quantity: number;
+    deliveryOptionId: string;
+  }[];
+}
+
+export function Header({ cart }: HeaderProps) {
   const [searchParams] = useSearchParams();
   const searchText = searchParams.get('search');
   const [search, setSearch] = useState(searchText || '');
   const navigate = useNavigate();
 
 
-  const updateSearchInput = (event)=>{
+  const updateSearchInput = (event: React.ChangeEvent<HTMLInputElement>)=>{
     setSearch(event.target.value);
   }
 
